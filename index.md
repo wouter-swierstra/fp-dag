@@ -21,11 +21,120 @@ The FP Dag took place on January 8th 2027, in the
 of the Utrecht University's Library on the Utrecht Science Park. There
 is a tram nearby with regular trams to and from Utrecht CS.
 
-## Talks and schedule
+## Talks and (preliminary) schedule
+
+|:-----------:|:-------------------------------------|:----------------------------------------------------------------------------------------------|
+| 09:30-10:00 | **Registration**                     |                                                                                               |
+| 10:00-10:30 | [Alejandro Serrano Mena](#alejandro) | How Kotlin has embraced immutability                                                          |
+| 10:30-11:00 | [Tim Steenvoorden](#tim)             | Borrowing is second class                                                                     |
+| 11:00-11:30 | **Break**                            |                                                                                               |
+| 11:30-12:00 | [Jaro Reinders](#jaro)               | Linear time monadic parser combinators                                                        |
+| 12:00-12:30 | [Ruben Backx](#ruben)                | Programs and Proofs in Practice: A Grounded Theory on How People Program with Dependent Types |
+| 12:30-14:00 | **Lunch**                            |                                                                                               |
+| 14:00-14:30 | [Samuel Klumpers](#samuel)           | Calculating HyloSub: Linear Time Iso-Recursive Subtyping                                      |
+| 14:30-15:00 | [Victor Miraldo](#victor)            | Coalgebraic Multi-Clock Simulation                                                            |
+| 15:00-15:30 | **Break**                            |                                                                                               |
+| 15:30-16:00 | [Edsko de Vries](#edsko)             | TBA                                                                                           |
+| 16:00-16:30 | [Anne Baanen](#anne)                 | TBA                                                                                           |
+| 18:00-ish   | Dinner                               |                                                                                               |
+
+
+### Alejandro Serrano Mena - How Kotlin has embraced immutability<a id="alejandro"></a>
+
+Immutable data is becoming central in the way we develop. However, the
+mental model is slightly different than the usual mutability-centric
+paradigms. How to bring immutability to the masses without alienating
+them? In this talk we look at Kotlin’s approach to this matter — "copy
+properties” and “copy lambdas” — and compare them to other approaches.
+
+### Tim Steenvoorden - Borrowing is second class<a id="tim"></a>
+
+Safe memory management is crucial in programming languages, balancing
+runtime overhead, flexibility, and programmer effort. Existing
+approaches either impose runtime overhead (e.g., garbage collection) or
+restrict flexibility (e.g., strict ownership systems) which often leads
+to code duplication. This work addresses the challenge of designing a
+system that supports performant and polymorphic memory management in a
+functional language with higher-order functions.
+
+We present System B, a calculus distinguishing _borrowed_, _owned_, and
+_shared_ bindings, enabling multiple optimized implementations from a
+single function definition. Bindings that are only borrowed, coincide
+with _second class values_ and can be allocated on the stack. While
+providing a functional interface, _uniquely_ owned memory at runtime is
+safely reusable. We demonstrate System B's feasibility by positioning it
+along efficiency and polymorphism axes relative to existing languages.
+
+Our (ongoing) formalisation of System B in the Agda proof assistent
+ensures soundness and completeness of our type system and safety with
+respect to a resource aware operational semantics. We believe System B
+
+### Ruben Backx - Programs and Proofs in Practice: A Grounded Theory on How People Program with Dependent Types<a id="ruben"></a>
+
+Dependently typed programming languages (DTPLs) are powerful tools that
+help improve software correctness. How- ever, they currently serve niche
+communities, and have not yet been adopted in mainstream software
+development pro- cesses. Through this work, we aim to understand how
+people program in dependently typed languages to provide a solid,
+layered understanding of the starting point for any future advancements
+in DTPL design. We apply the small-scale, emergent-mode Socio-Technical
+Grounded Theory method- ology to develop a theory grounded in data from
+interviews conducted with DTPL users with varying levels of experi-
+ence, using Agda, Rocq, and Lean. Our results show how DTPL programmers
+use types to plan and constrain their programs; make trade-offs in how
+they represent data; and continuously interact with the compiler to
+construct a pro- gram iteratively. Based on our findings, we have
+formulated five recommendations for the developers and maintainers of
+DTPLs who wish to make their work more accessible to a broader audience
+of software developers.
+
+
+### Jaro Reinders - Linear time monadic parser combinators<a id="jaro"></a>
+
+Parsing context free grammars is hard. Even some of the best algorithms
+take cubic time in the worst case. Monadic parser combinators are a more
+expressive staple of functional programming, but usually also even less
+performant: exponential time backtracking is still a common sight. In
+1996, Doaitse Swierstra and Luc Duponcheel published a paper on
+combinator parsing, which uses a small analysis to ensure linear running
+time. They do note, however, that more expressive monadic combinators
+are incompatible with the required analysis. While this inspired John
+Hughes to introduce arrows, Doaitse Swierstra later writes that they
+discovered a way to make the analysis work for linear time monadic
+parser combinators.
+
+This talk is a modern introduction to monadic combinator parsing with a
+discussion on how monads impact program analysis, culminating in the
+monadic completion of Doaitse Swierstra and Luc Duponcheel's linear time
+parser combinators.
+
+
+### Samuel Klumpers - Calculating HyloSub: Linear Time Iso-Recursive Subtyping<a id="samuel"></a>
+
+Structural subtyping allows one to write a program for a less specific
+type, and later decide to run it on a more specific type, while leaving
+the task of deciding if a type substitution is safe to the compiler (as
+opposed to e.g., Java or C#, in which the programmer explicitly declares
+subtypes).  In the presence of (iso-)recursive types, this requires a
+(fast) (iso-)recursive subtyping checker. For a long time, the fastest
+algorithms for iso-recursive subtyping ran in worst-case O(nm) time for
+types of size n with m recursive binders.
+
+We present HyloSub, the first worst-case O(n) time algorithm for
+iso-recursive subtyping, and prove its correctness w.r.t. the weakly
+positive subtyping rules.  Rather than proving correctness after the
+fact, we use program calculation to obtain HyloSub as the
+correct-by-construction result of a sequence of calculation/optimization
+steps.
+
+### Victor Miraldo - Coalgebraic Multi-Clock Simulation<a id="victor"></a>
+
+### Edsko de Vries - TBA<a id="edsko"></a>
+
+### Anne Baanen - TBA<a id="anne"></a>
 
 If you are interested in giving a talk or have any questions, please
-contact the Wouter Swierstra (w.s.swierstra@uu.nl). We will announce the
-final schedule shortly by the end of the year.
+contact the Wouter Swierstra (w.s.swierstra@uu.nl). 
 
 
 ## Dinner
