@@ -135,11 +135,16 @@ steps.
 
 ### Edsko de Vries - TBA<a id="edsko"></a>
 
-### Anne Baanen - TBA<a id="anne"></a>
+### Anne Baanen - Mathlib, the Lean Mathematical Library <a id="anne"></a>
 
-If you are interested in giving a talk or have any questions, please
-contact the Wouter Swierstra (w.s.swierstra@uu.nl). 
-
+Mathlib is the leading library of formalized mathematics in the Lean
+proof asisstant and programming language, and serves as the foundation
+for essentially all formalization projects in Lean. Maintaining high
+standards across the library with millions of lines of code and nearly a
+thousand contributors requires constant effort from the team of
+reviewers and maintainers. In this talk I cover a brief history of
+Mathlib, how it operates today and speculate on some possible futures
+for the project.
 
 ## Dinner
 
