@@ -34,8 +34,9 @@ is a tram nearby with regular trams to and from Utrecht CS.
 | 14:00-14:30 | [Samuel Klumpers](#samuel)           | Calculating HyloSub: Linear Time Iso-Recursive Subtyping                                      |
 | 14:30-15:00 | [Victor Miraldo](#victor)            | Coalgebraic Multi-Clock Simulation                                                            |
 | 15:00-15:30 | **Break**                            |                                                                                               |
-| 15:30-16:00 | [Edsko de Vries](#edsko)             | TBA                                                                                           |
-| 16:00-16:30 | [Anne Baanen](#anne)                 | TBA                                                                                           |
+| 15:30-16:00 | [Edsko de Vries](#edsko)             | Not Slop: Getting better code out of LLMs                                                     |
+|             |                                      |                                                                                               |
+| 16:00-16:30 | [Anne Baanen](#anne)                 | Mathlib, the Lean Mathematical Library                                                        |
 | 18:00-ish   | Dinner                               |                                                                                               |
 
 
@@ -133,7 +134,21 @@ steps.
 
 ### Victor Miraldo - Coalgebraic Multi-Clock Simulation<a id="victor"></a>
 
-### Edsko de Vries - TBA<a id="edsko"></a>
+### Edsko de Vries - Not Slop: Getting better code out of LLMs <a id="edsko"></a>
+
+One of the most important reasons why functional programming
+matters is that it makes it easier to reason about code. In this
+presentation I will report on a series of experiments in which we try to
+get better code out of LLMs by focusing on properties, property-based
+testing, and design by contract (pre- and post-conditions and
+invariants). Early results are promising: when done well, agents produce
+more readable code with fewer bugs. It can easily backfire, however:
+without proper guidance, agents tend to write terrible properties, which
+may even result in worse code; I will show examples of this happening,
+as well as some ways in which we can try to avoid it. I believe this is
+important work: the hard-won lessons of the last few decades of computer
+science on how to write good code will only become more important as
+more code is written by agents rather than humans.
 
 ### Anne Baanen - Mathlib, the Lean Mathematical Library <a id="anne"></a>
 
@@ -148,8 +163,9 @@ for the project.
 
 ## Dinner
 
-We will end the day with a joint dinner (at your own expense). We'll
-provide more information about the dinner plans later.
+We will end the day with a joint dinner (at your own expense). The
+dinner will be at [restaurant Luc](https://lucutrecht.nl/); we will be
+in touch to confirm your participation.
 
 ## Registration
 
